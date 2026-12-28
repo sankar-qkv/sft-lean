@@ -1,0 +1,15 @@
+base_model: Qwen/Qwen3-4B
+base_model_revision: 1cfa9a7208912126459214e8b04321603b3df60c
+prompt_format: chat_prefill_v1
+instruction: "Complete the following Lean 4 proof. Reply with Lean code only."
+enable_thinking: false
+n: 8
+temperature: 0.7
+top_p: 0.95
+top_k: 20
+max_tokens: 1024
+max_model_len: 3072
+stop: ["```"]
+seed: 0
+lean_timeout_single_s: 90
+lean_timeout_batch_s: "60 + 10 * n_items"

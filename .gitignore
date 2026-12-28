@@ -1,0 +1,30 @@
+# Markdown files (docs, plans, notes) are not pushed
+*.md
+!README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.token
+
+# Large artifacts (these live on the Hugging Face Hub)
+*.safetensors
+*.bin
+*.pt
+*.gguf
+checkpoints/
+outputs/
+wandb/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

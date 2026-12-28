@@ -1,0 +1,22 @@
+# Versions the notebooks actually ran with (Colab T4, December 2026).
+# Pins are taken from the notebooks' printed output and the trainer's model card.
+# Unpinned packages were not recorded; any recent version worked.
+
+# Training (notebooks 05-07) and Lean checking (02, 04, 09)
+torch==2.14.1
+transformers==5.24.1
+peft==0.22.0
+bitsandbytes==0.51.0
+datasets==5.0.1
+tokenizers==0.23.3
+accelerate
+huggingface_hub
+pandas
+matplotlib
+
+# Generation (notebooks 03, 08) runs in its own uv virtual environment,
+# because vLLM pins its own torch (2.14.0+cu130 here). Install it there, not with the above:
+#   vllm==0.35.0
+
+# Lean (installed by the notebooks with elan, not pip):
+#   Lean v4.9.0-rc1, Mathlib commit d1d1e4b72c6e009edd97cabe1d661b021fe8eeae
